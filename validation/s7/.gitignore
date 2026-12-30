@@ -1,0 +1,7 @@
+# Generated and local-only S7 content
+generated/
+local/
+baseline/raw/
+*.local.*
+__pycache__/
+*.pyc

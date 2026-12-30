@@ -1,0 +1,164 @@
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="zh">
+    <string name="app_name">PictLeaf</string>
+    <string name="app_subtitle">把图片整理成一份 PDF</string>
+
+    <string name="empty_title">还没有添加图片</string>
+    <string name="empty_description">从相册中选择图片，每次最多 %1$d 张，可多次添加。</string>
+    <string name="select_images">选择图片</string>
+
+    <string name="add_images">添加图片</string>
+    <string name="generate_pdf">生成 PDF</string>
+    <string name="selected_count">已选择 %1$d 张图片</string>
+    <string name="delete_hint">点击 × 删除</string>
+
+    <string name="image_description">第 %1$d 张图片</string>
+    <string name="delete_image">删除第 %1$d 张图片</string>
+
+    <string name="images_unavailable">有 %1$d 张图片已无法访问，已从列表中移除</string>
+    <string name="pick_limit_exceeded">单次最多添加 %1$d 张，累计最多 %2$d 页，另有 %3$d 张未添加</string>
+    <string name="pick_non_image_skipped">已忽略 %1$d 个非图片文件</string>
+
+    <string name="pdf_generating">正在生成 PDF…</string>
+    <string name="pdf_saving">正在保存 PDF…</string>
+    <string name="pdf_waiting_destination">正在等待选择保存位置…</string>
+    <string name="pdf_cancel_save">取消保存</string>
+    <string name="pdf_saved">PDF 已保存</string>
+
+    <string name="pdf_error_empty">没有可导出的图片，请先添加图片</string>
+    <string name="pdf_error_page_failed">第 %1$d 页（对应第 %1$d 张图片）转换失败：%2$s</string>
+    <string name="pdf_error_page_unreadable">无法读取图片，可能已被删除或权限已失效</string>
+    <string name="pdf_error_page_decode">图片格式无法识别或文件已损坏</string>
+    <string name="pdf_error_page_invalid_size">图片尺寸无效</string>
+    <string name="pdf_error_page_out_of_memory">内存不足，无法处理这张图片</string>
+    <string name="pdf_error_page_write">写入 PDF 页面失败</string>
+    <string name="pdf_error_output">无法写入临时 PDF 文件</string>
+    <string name="pdf_error_out_of_memory">内存不足，无法生成 PDF</string>
+    <string name="pdf_error_scratch">无法创建 PDF 所需的临时存储空间</string>
+    <string name="pdf_error_storage_full">存储空间不足，请清理后重试</string>
+    <string name="pdf_error_destination">无法打开保存位置，请重新选择</string>
+    <string name="pdf_error_copy">保存 PDF 失败，请重试</string>
+    <string name="pdf_error_copy_partial">保存 PDF 失败，目标位置可能残留不完整的文件，请手动检查</string>
+    <string name="pdf_error_storage_full_partial">存储空间不足，保存失败；目标位置可能残留不完整的文件，请手动检查</string>
+    <string name="pdf_error_temp_missing">临时 PDF 文件已丢失，请重新生成</string>
+    <string name="pdf_error_unexpected">生成 PDF 时发生未知错误，请重试</string>
+
+    <!-- Main screen modes -->
+    <string name="mode_pdf">普通 PDF</string>
+    <string name="mode_scanner">文档扫描</string>
+    <string name="order_pages">调整顺序</string>
+    <string name="order_done">完成排序</string>
+    <string name="order_choose_source">点选要移动的页面，再点选目标位置。顺序会立即更新。</string>
+    <string name="order_choose_destination">将第 %1$d 页移到哪里？再次点选原页可取消。</string>
+    <string name="scan_export_pdf">导出 PDF</string>
+
+    <!-- Scanner restore handshake -->
+    <string name="scan_restore_rejected">本地扫描记录与当前图片不一致，已保留当前图片列表</string>
+    <string name="scan_restore_unreadable">有 %1$d 张恢复的图片可能无法访问，将显示为扫描失败</string>
+
+    <!-- Scanner status header -->
+    <string name="scan_progress">扫描进度：%1$d / %2$d</string>
+    <string name="scan_pending_count">待确认：%1$d 张</string>
+    <string name="scan_failed_count">失败：%1$d 张</string>
+    <string name="scan_processing_count">处理中：%1$d 张</string>
+    <string name="scan_restoring">正在恢复扫描会话…</string>
+    <string name="scan_no_images_hint">请先选择图片</string>
+    <string name="scan_processing_hint">扫描进行中，请等待完成</string>
+    <string name="scan_failed_hint">有 %1$d 张图片扫描失败，请重试或移除</string>
+    <string name="scan_pending_hint">有 %1$d 张图片待逐张确认</string>
+    <string name="scan_ready_to_export">所有页面已就绪，可以导出 PDF</string>
+    <string name="scan_syncing">正在同步页面状态…</string>
+    <string name="scan_export_state_changed">页面状态已变化，请稍后重试</string>
+    <string name="scan_flush_failed_export">扫描设置未能保存，继续使用当前页面导出</string>
+    <string name="scan_persistence_incomplete">有 %1$d 页扫描设置未能保存，重启后可能需要重新扫描</string>
+    <string name="scan_persistence_failed">扫描设置未能保存，导出仍使用当前页面</string>
+
+    <!-- Scanner page states -->
+    <string name="scan_status_waiting">等待扫描</string>
+    <string name="scan_status_queued">排队中</string>
+    <string name="scan_status_processing">正在扫描</string>
+    <string name="scan_status_ready">已完成</string>
+    <string name="scan_status_confirmed">已确认</string>
+    <string name="scan_status_pending_review">待确认</string>
+    <string name="scan_status_full_image">使用原图</string>
+    <string name="scan_status_failed">失败</string>
+    <string name="scan_tap_to_confirm">点击确认裁切</string>
+    <string name="scan_tap_to_fix">点击查看原因</string>
+    <string name="scan_thumbnail_placeholder">预览待重建</string>
+    <string name="scan_page_image_description">第 %1$d 页缩略图</string>
+    <string name="scan_delete_page">删除第 %1$d 页</string>
+
+    <!-- Scanner failure reasons -->
+    <string name="scan_failure_title">第 %1$d 页扫描失败</string>
+    <string name="scan_failure_source_unreadable">无法读取图片，请重新选择或检查访问权限。</string>
+    <string name="scan_failure_color_space">当前图片无法安全完成色彩转换。</string>
+    <string name="scan_failure_decode">图片格式无法识别或文件已损坏。</string>
+    <string name="scan_failure_invalid_size">图片尺寸无效。</string>
+    <string name="scan_failure_out_of_memory">内存不足，请减少图片数量后重试。</string>
+    <string name="scan_failure_detection">文档检测失败，可以重新尝试。</string>
+    <string name="scan_failure_transform">透视变换失败，可以重新尝试。</string>
+    <string name="scan_failure_enhancement">图像增强失败，可以重新尝试。</string>
+    <string name="scan_failure_invalid_output">扫描结果无效，可以重新尝试。</string>
+    <string name="scan_failure_unexpected">扫描处理失败，可以重新尝试。</string>
+
+    <!-- MEDIUM confirmation panel -->
+    <string name="scan_review_title">确认第 %1$d 页</string>
+    <string name="scan_review_message">自动裁切可能不准确，请检查第 %1$d 页后再导出。</string>
+    <string name="scan_confidence_medium">检测置信度：中等（MEDIUM）</string>
+    <string name="scan_review_status_pending">当前状态：待确认</string>
+    <string name="scan_review_status_confirmed">当前状态：已确认</string>
+    <string name="scan_review_preview_pending">自动裁切预览正在重建，请稍候…</string>
+    <string name="scan_accept_auto_crop">接受自动裁切</string>
+    <string name="scan_use_full_image">使用整张原图</string>
+    <string name="scan_retry">重新检测</string>
+    <string name="scan_remove_page">移除该图片</string>
+    <string name="scan_close">关闭</string>
+
+    <!-- Manual crop and enhancement editor -->
+    <string name="scan_editor_title">编辑第 %1$d / %2$d 页</string>
+    <string name="scan_editor_cancel">取消</string>
+    <string name="scan_editor_apply">应用更改</string>
+    <string name="scan_editor_applying">正在应用…</string>
+    <string name="scan_editor_apply_failed">应用失败：</string>
+    <string name="scan_editor_tab_crop">裁切</string>
+    <string name="scan_editor_tab_effect">效果</string>
+
+    <string name="scan_editor_source_loading">正在加载原图…</string>
+    <string name="scan_editor_source_failed">无法加载这一页的原图</string>
+    <string name="scan_editor_source_retry">重新加载原图</string>
+    <string name="scan_editor_preview_description">扫描效果预览</string>
+    <string name="scan_editor_preview_loading">正在生成效果预览…</string>
+    <string name="scan_editor_preview_failed">效果预览生成失败</string>
+    <string name="scan_editor_preview_retry">重试预览</string>
+    <string name="scan_editor_preview_updating">更新预览</string>
+
+    <string name="scan_editor_crop_hint">拖动四角调整裁切范围，裁切外的区域将不会进入 PDF</string>
+    <string name="scan_editor_crop_rotation_note">裁切视图始终显示未旋转的原图；旋转会应用到效果预览和最终 PDF</string>
+    <string name="scan_editor_crop_invalid">裁切框形状无效或边过短，已保留上一次有效裁切</string>
+    <string name="scan_editor_crop_origin_auto">当前裁切：自动检测</string>
+    <string name="scan_editor_crop_origin_manual">当前裁切：手动调整</string>
+    <string name="scan_editor_crop_origin_full">当前裁切：整张图片</string>
+    <string name="scan_editor_crop_reset">恢复默认裁切</string>
+    <string name="scan_editor_use_full_image">使用整张图片</string>
+    <string name="scan_editor_undo_all">撤销全部更改</string>
+
+    <string name="scan_editor_rotate">旋转 90°</string>
+    <string name="scan_editor_rotation_value">当前方向：%1$d°</string>
+
+    <string name="scan_editor_enhancement">图像增强</string>
+    <string name="scan_editor_mode_original">原图</string>
+    <string name="scan_editor_mode_auto_color">彩色增强</string>
+    <string name="scan_editor_mode_grayscale">灰度</string>
+    <string name="scan_editor_mode_black_and_white">黑白</string>
+    <string name="scan_editor_original_note">原图模式不进行任何增强，裁切与旋转仍然生效。</string>
+    <string name="scan_editor_bw_note">黑白模式只提供阈值偏移；锐化与亮度、对比度在该模式下不适用，已隐藏。</string>
+    <string name="scan_editor_bw_fallback">此页不满足黑白二值化条件，已回退为灰度显示；黑白阈值偏移对当前效果无效。</string>
+    <string name="scan_editor_brightness">亮度</string>
+    <string name="scan_editor_contrast">对比度</string>
+    <string name="scan_editor_sharpness">锐化</string>
+    <string name="scan_editor_threshold">黑白阈值偏移</string>
+    <string name="scan_editor_enhancement_reset">恢复默认增强</string>
+
+    <string name="scan_editor_edit">编辑</string>
+    <string name="scan_editor_edit_page_description">编辑第 %1$d 页</string>
+    <string name="scan_editor_edit_crop">手动调整裁切</string>
+</resources>

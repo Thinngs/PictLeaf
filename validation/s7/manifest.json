@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "stage": "S7.0",
+  "generator": "validation/s7/tools/generate_fixtures.py",
+  "notes": [
+    "All files are synthetic and contain no personal data.",
+    "generated/ is gitignored; regenerate with the command in README.md.",
+    "The calibration card is intended for print/photo review."
+  ],
+  "files": [
+    {
+      "path": "calibration_card_A4.pdf",
+      "kind": "printable_calibration_card",
+      "pages": 2,
+      "dpi": 300,
+      "sha256": "64e784b47f444c6c0c2a717f95d4ca5ccf6c13b3cf46d07be992eb3b0227d819",
+      "notes": "Synthetic card; print at 100% / actual size."
+    },
+    {
+      "path": "generated/sparse_005.png",
+      "kind": "sparse_text",
+      "target_ink_fraction": 0.005,
+      "measured_ink_fraction": 0.00544,
+      "width": 1600,
+      "height": 2200,
+      "sha256": "df11da10507d68925264dbeb798dcc075c0ed23276979fefb9fe11341ea930e9"
+    },
+    {
+      "path": "generated/sparse_010.png",
+      "kind": "sparse_text",
+      "target_ink_fraction": 0.01,
+      "measured_ink_fraction": 0.010296,
+      "width": 1600,
+      "height": 2200,
+      "sha256": "5c81736273012100a955638b8bd66345bb748401c55adfd0f7254d939bed8751"
+    },
+    {
+      "path": "generated/sparse_020.png",
+      "kind": "sparse_text",
+      "target_ink_fraction": 0.02,
+      "measured_ink_fraction": 0.020719,
+      "width": 1600,
+      "height": 2200,
+      "sha256": "556b6ba35349f7363a5c7716d8f075b4448ec368e76c8c39de90afe2bf74a161"
+    },
+    {
+      "path": "generated/sparse_030.png",
+      "kind": "sparse_text",
+      "target_ink_fraction": 0.03,
+      "measured_ink_fraction": 0.030316,
+      "width": 1600,
+      "height": 2200,
+      "sha256": "d42ea6ef19af75dbd31548585362ee65ce05d0c7fbcf6497006af5f26d42e57a"
+    },
+    {
+      "path": "generated/pure_black.png",
+      "kind": "pure_black",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "a510032fa67fa3e9354e066bb45ef3218b03a27005a299487a95c3a84d04d4ab"
+    },
+    {
+      "path": "generated/pure_white.png",
+      "kind": "pure_white",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "7dc73e7a11fd6f990a6f3b57754610a7800e7ac9de3d220aa46cf2c2b770ddfb"
+    },
+    {
+      "path": "generated/pure_gray.png",
+      "kind": "pure_gray",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "11accac2bdd60dcac02e412727fb9527622f371348869c711ac6218d17a24027"
+    },
+    {
+      "path": "generated/noise.png",
+      "kind": "noise",
+      "width": 1600,
+      "height": 1200,
+      "sha256": "439b155fe21353b9023d8582844011cf9cf60943ea22b8ede50660aab533dec0"
+    },
+    {
+      "path": "generated/shadow_text.png",
+      "kind": "shadow_text",
+      "width": 1600,
+      "height": 2200,
+      "sha256": "f7fa13602ed26418d19deedcde6ffa8f8fda77123cf2b40774794e8b3e3f85d5"
+    },
+    {
+      "path": "generated/low_contrast_text.png",
+      "kind": "low_contrast_text",
+      "width": 1600,
+      "height": 2200,
+      "sha256": "727dd9e5efcea8e6daf4f4eb546d7d3caf19d5c845ec853b465205aab6ed15da"
+    },
+    {
+      "path": "generated/color_document.png",
+      "kind": "color_document",
+      "width": 1600,
+      "height": 2200,
+      "sha256": "607a82e583f5d85d83fa1af53c2c50caa3979d2e3d6e07c16b2c97dee6264f54"
+    },
+    {
+      "path": "generated/pencil_strokes.png",
+      "kind": "pencil_strokes",
+      "width": 1600,
+      "height": 2200,
+      "sha256": "8baa74c985b9fcd06d427352ef86ed8b3a12e5a8f257bdf80a07e2c9f175232f"
+    },
+    {
+      "path": "generated/table_borders.png",
+      "kind": "table_borders",
+      "width": 1600,
+      "height": 2200,
+      "sha256": "e756aa796c8a4fe92c0ae3344e380158192d4c07f95a16ad308a59f21021269c"
+    },
+    {
+      "path": "generated/exif_rotated.jpg",
+      "kind": "exif_rotated",
+      "width": 1600,
+      "height": 1200,
+      "exif_orientation": 6,
+      "expected_display_rotation_deg": 90,
+      "sha256": "978a614bd62032eaef83bd7e2afb67379e45c03c96f6778d77f87b813aa054b0"
+    },
+    {
+      "path": "generated/transparent.png",
+      "kind": "transparent_png",
+      "width": 1000,
+      "height": 800,
+      "expected": "transparent pixels composited on white",
+      "sha256": "914efc6a2ddae514041f523dd9fc202f4b5e756718bd0b62b3d7eb9dc736a625"
+    },
+    {
+      "path": "generated/large_50mp.jpg",
+      "kind": "large_50mp",
+      "width": 8000,
+      "height": 6000,
+      "notes": "Synthetic; do not commit. Use for decode / memory tests.",
+      "sha256": "9b1b492021591eb7f43a7ecfe591695c3955497e7bd08fa2c4ed858e65b5b13f"
+    }
+  ]
+}
