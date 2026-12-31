@@ -1,6 +1,10 @@
 <p align="center"><img src="branding/pictleaf-512.png" width="112" alt="PictLeaf"></p>
 <h1 align="center">PictLeaf · 图转</h1>
 <p align="center"><strong>让图片成页。</strong><br>From pictures to pages.</p>
+<p align="center">
+  <strong><a href="https://github.com/Thinngs/PictLeaf/releases/latest">下载最新版 · Download Latest Release</a></strong><br>
+  <a href="https://github.com/Thinngs/PictLeaf/releases/download/v1.0.0/PictLeaf-v1.0.0.apk">下载 v1.0.0 APK · Download v1.0.0 APK</a>
+</p>
 <p align="center"><code>Android 8.0+</code> <code>Kotlin</code> <code>Jetpack Compose</code> <code>Apache-2.0</code></p>
 
 把课件截图、手写笔记和拍下的纸质资料整理成一份 PDF。图片处理和 PDF 生成都在 Android 设备上完成。免费开源，无需账号，没有广告或订阅。
@@ -42,16 +46,24 @@ Turn slides, handwritten notes and photos of paper documents into a single PDF o
 
 One synthetic worksheet, one set of corners. From left to right, **Original · Auto Color · Grayscale · Black and White**. These are cropped, proportionally scaled previews from the app. Original keeps perspective correction. For faint marks, compare Original with Grayscale.
 
-<p align="center"><img src="docs/images/comparisons/original.png" width="24%" alt="原图 Original">
-<img src="docs/images/comparisons/auto.png" width="24%" alt="彩色增强 Auto Color">
-<img src="docs/images/comparisons/grayscale.png" width="24%" alt="灰度 Grayscale">
-<img src="docs/images/comparisons/mono.png" width="24%" alt="黑白 Black and White"></p>
+<p align="center"><img src="docs/images/comparisons/original.png" width="23%" alt="原图 Original">
+<img src="docs/images/comparisons/auto.png" width="23%" alt="彩色增强 Auto Color">
+<img src="docs/images/comparisons/grayscale.png" width="23%" alt="灰度 Grayscale">
+<img src="docs/images/comparisons/mono.png" width="23%" alt="黑白 Black and White"></p>
 
 ## 快速开始 · Getting started
 
-首个正式版本正在准备中。使用 Android 8.0（API 26）或更高版本，在 Android Studio 中运行 app，或按下方命令构建并安装调试包。添加图片、整理顺序，选择普通 PDF 或文档扫描。检查预览，生成 PDF 后在系统文件选择器中指定保存位置。
+在 Android 8.0（API 26）及以上设备上，从 [GitHub Releases](https://github.com/Thinngs/PictLeaf/releases/latest) 下载并安装 APK，无需编译或注册。应用可离线使用，英文名为 PictLeaf，操作界面以中文为主。请勿安装来源不明的 APK。
 
-The first release is in preparation. Run the app module from Android Studio on Android 8.0 (API 26) or later, or build and install the debug APK below. Add images, arrange the pages and choose standard PDF or document scan. Review the preview, generate the PDF and select a destination in the system file picker.
+旧调试版与正式版签名不同，可能无法直接覆盖安装。如需卸载调试版，请先导出重要文档并备份需要保留的数据。
+
+添加图片、整理顺序，选择普通 PDF 或文档扫描。检查预览，生成 PDF 后在系统文件选择器中指定保存位置。
+
+On Android 8.0 (API 26) or later, install the APK from [GitHub Releases](https://github.com/Thinngs/PictLeaf/releases/latest). No build or account is required. The app works offline. Its English name is PictLeaf, and most controls are in Chinese. Avoid APKs from unknown sources.
+
+An older debug build uses a different signing key, so Android may block an in-place update. Export important documents and back up any data you need before uninstalling it.
+
+Add images, arrange the pages and choose standard PDF or document scan. Review the preview, generate the PDF and select a destination in the system file picker.
 
 ## 隐私 · Privacy
 
@@ -71,7 +83,12 @@ Built with Kotlin, coroutines, AndroidX, Jetpack Compose and Material 3. The bit
 
 ## 构建 · Build
 
-本轮在 Windows、JDK 25、Android SDK Platform 37 和 Gradle Wrapper 9.6.0 上验证。用 Android Studio 打开仓库根目录，配置 SDK 和 Gradle JDK 后同步，或设置 JAVA_HOME 与 ANDROID_HOME。首次构建需联网获取依赖。
+```sh
+git clone https://github.com/Thinngs/PictLeaf.git
+cd PictLeaf
+```
+
+在 Windows、JDK 25、Android SDK Platform 37 和 Gradle Wrapper 9.6.0 上验证。用 Android Studio 打开仓库根目录，配置 SDK 和 Gradle JDK 后同步，或设置 JAVA_HOME 与 ANDROID_HOME。首次构建需联网获取依赖。
 
 Verified on Windows with JDK 25, Android SDK Platform 37 and Gradle Wrapper 9.6.0. Open the repository root in Android Studio, select the SDK and Gradle JDK and sync, or set JAVA_HOME and ANDROID_HOME. The first build needs network access for dependencies.
 
@@ -87,9 +104,9 @@ Verified on Windows with JDK 25, Android SDK Platform 37 and Gradle Wrapper 9.6.
 sh gradlew :app:assembleDebug :app:assembleRelease
 ```
 
-调试包位于 `app/build/outputs/apk/debug/app-debug.apk`。Release 默认未签名。
+调试包位于 `app/build/outputs/apk/debug/app-debug.apk`。本地构建的 Release 默认未签名，GitHub 发布的 v1.0.0 APK 已签名。
 
-Install the debug APK at `app/build/outputs/apk/debug/app-debug.apk`. Release builds are unsigned by default.
+Install the debug APK at `app/build/outputs/apk/debug/app-debug.apk`. Local release builds are unsigned by default. The v1.0.0 APK on GitHub is signed.
 
 ## 测试 · Testing
 
@@ -105,9 +122,11 @@ python tools/emulator_tests.py --serial emulator-5584 --avd ImageToPDF_QA35
 
 ## 已知限制 · Known limitations
 
-系统选择器可能限制选图数量。大量高分辨率照片需要更多内存和时间。阴影、反光或复杂背景可能影响检测和增强，请手动检查四角。PDF 为图片页，没有 OCR 文字层。应用名称已本地化，操作界面仍以中文为主。
+系统选择器可能限制选图数量。大量高分辨率照片需要更多内存和时间。阴影、反光、低对比度或复杂背景可能影响检测和增强，请手动检查四角。PDF 为图片页，没有 OCR 文字层。应用名称已本地化，操作界面仍以中文为主。
 
-System pickers may impose lower limits. Large batches of high-resolution photos take more memory and time. Shadows, glare and busy backgrounds can affect detection and enhancement. Check the corners manually. PDFs contain images without an OCR text layer. The app name is localized, while most controls are in Chinese.
+System pickers may impose lower limits. Large batches of high-resolution photos take more memory and time. Shadows, glare, low contrast and busy backgrounds can affect detection and enhancement. Check the corners manually. PDFs contain images without an OCR text layer. The app name is localized, while most controls are in Chinese.
+
+[更新记录 · Changelog](CHANGELOG.md)
 
 ## 参与项目 · Contributing
 

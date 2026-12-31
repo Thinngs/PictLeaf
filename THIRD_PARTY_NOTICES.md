@@ -1,6 +1,6 @@
 # 第三方声明 · Third-party notices
 
-本清单对应 1.0.0 开发版的 releaseRuntimeClasspath。分发 APK 时请保留 [assets/licenses](app/src/main/assets/licenses) 全部文件和制品自带声明。复制组件源文件时请一并保留原有版权、许可、归属及修改说明。上游声明中的项目名和年份按各自版本保留。
+本清单对应 PictLeaf v1.0.0 正式版的 releaseRuntimeClasspath。分发 APK 时请保留 [assets/licenses](app/src/main/assets/licenses) 全部文件和制品自带声明。复制组件源文件时请一并保留原有版权、许可、归属及修改说明。上游声明中的项目名和年份按各自版本保留。
 
 ## 随应用分发 · Runtime
 
